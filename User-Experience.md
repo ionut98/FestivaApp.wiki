@@ -11,6 +11,7 @@ _**2. Displaying all the shows**_
 
 _**3. Search all the shows which will happen on a specific date**_
 * you have to enter a date in the right corner field
+
 ![searching](https://media.giphy.com/media/65TjWuuewpvSx5cneQ/giphy.gif)
 
 **_4. Buy a ticket_**
